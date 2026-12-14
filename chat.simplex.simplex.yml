@@ -33,15 +33,15 @@ modules:
       - type: file
         only-arches: [x86_64]
         dest-filename: simplex.appimage
-        url: https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.7/simplex-desktop-x86_64.AppImage
-        sha256: e0c3d5fb7c21f5195d0e7aec20f8c21d586fc31298d674d8262a192bde8b94c7
+        url: https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.8/simplex-desktop-x86_64.AppImage
+        sha256: 41f6248838d600b6426bb241b69e13d41b55d055d2875dc0da52a8dad0ec6ffd
       - type: file
         only-arches: [aarch64]
         dest-filename: simplex.appimage
-        url: https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.7/simplex-desktop-aarch64.AppImage
-        sha256: b6b4ba7044906b75742133b1bfc84985b2528017aed823f765b3e17f7fbda1b7
+        url: https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.8/simplex-desktop-aarch64.AppImage
+        sha256: e294d12ee25fa7c9e2114bee996b5b42c4b5bbe87125a975ca9f68a1a8f2bb90
       - type: file
         path: simplex
       - type: git
         url: https://github.com/simplex-chat/simplex-chat
-        commit: 8a2524bc8fd621ac9ee3912b566a596ecadb1470
+        commit: 67637ca92d2e171d705c81ae871e154016707f4e
